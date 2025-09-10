@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104648337380",
+    "project_id": "appmaikon",
+    "storage_bucket": "appmaikon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104648337380:android:f8bf1eacc4c3456f9389f1",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLzeMtahsjZK9csq0wKr-w4tX33LlAQyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
